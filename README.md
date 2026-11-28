@@ -66,3 +66,7 @@ pip install -r requirements.txt
 
 - The frozen configuration writes paths as `Version_2/...`, the folder name used when it was frozen. The code resolves them against the repository root. The configuration and protocol are kept byte-identical so that their recorded hashes still match. In the specification, only file names and the opening summary were updated to match this repository.
 - Case identifiers have the form `v2-0001` to `v2-1000`, as fixed by the frozen configuration.
+
+## Licence
+
+The code and the files in this repository are released under the [MIT licence](LICENSE). The licence does not cover the source data (the Kaggle claim records and the CarDD photographs), which remain under their own terms and are not included here.
