@@ -1,0 +1,169 @@
+{
+  "note": "exploratory; correct route per claim and factor from Table 1; gated decision of the decision model (combiner fitted on all 1,000 cases, tau = 0.90); cached responses only",
+  "by_factor": {
+    "1.0": {
+      "share_correct_route": {
+        "approve": 1.0,
+        "audit": 0.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.6,
+        "audit": 0.016666666666666666,
+        "refer": 0.38333333333333336
+      },
+      "accuracy_after_gate": 0.6,
+      "when_correct_is_approve": {
+        "n": 60,
+        "approved": 0.6,
+        "audited": 0.016666666666666666,
+        "referred": 0.38333333333333336
+      }
+    },
+    "1.5": {
+      "share_correct_route": {
+        "approve": 1.0,
+        "audit": 0.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.5833333333333334,
+        "audit": 0.016666666666666666,
+        "refer": 0.4
+      },
+      "accuracy_after_gate": 0.5833333333333334,
+      "when_correct_is_approve": {
+        "n": 60,
+        "approved": 0.5833333333333334,
+        "audited": 0.016666666666666666,
+        "referred": 0.4
+      }
+    },
+    "2.0": {
+      "share_correct_route": {
+        "approve": 1.0,
+        "audit": 0.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.2,
+        "audit": 0.016666666666666666,
+        "refer": 0.7833333333333333
+      },
+      "accuracy_after_gate": 0.2,
+      "when_correct_is_approve": {
+        "n": 60,
+        "approved": 0.2,
+        "audited": 0.016666666666666666,
+        "referred": 0.7833333333333333
+      }
+    },
+    "2.25": {
+      "share_correct_route": {
+        "approve": 0.11666666666666667,
+        "audit": 0.0,
+        "refer": 0.8833333333333333
+      },
+      "share_decided": {
+        "approve": 0.08333333333333333,
+        "audit": 0.0,
+        "refer": 0.9166666666666666
+      },
+      "accuracy_after_gate": 0.9666666666666667,
+      "when_correct_is_approve": {
+        "n": 7,
+        "approved": 0.7142857142857143,
+        "audited": 0.0,
+        "referred": 0.2857142857142857
+      },
+      "when_correct_is_refer": {
+        "n": 53,
+        "approved": 0.0,
+        "audited": 0.0,
+        "referred": 1.0
+      }
+    },
+    "2.5": {
+      "share_correct_route": {
+        "approve": 0.11666666666666667,
+        "audit": 0.0,
+        "refer": 0.8833333333333333
+      },
+      "share_decided": {
+        "approve": 0.016666666666666666,
+        "audit": 0.016666666666666666,
+        "refer": 0.9666666666666667
+      },
+      "accuracy_after_gate": 0.8833333333333333,
+      "when_correct_is_approve": {
+        "n": 7,
+        "approved": 0.14285714285714285,
+        "audited": 0.0,
+        "referred": 0.8571428571428571
+      },
+      "when_correct_is_refer": {
+        "n": 53,
+        "approved": 0.0,
+        "audited": 0.018867924528301886,
+        "referred": 0.9811320754716981
+      }
+    },
+    "2.75": {
+      "share_correct_route": {
+        "approve": 0.0,
+        "audit": 1.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.0,
+        "audit": 0.016666666666666666,
+        "refer": 0.9833333333333333
+      },
+      "accuracy_after_gate": 0.016666666666666666,
+      "when_correct_is_audit": {
+        "n": 60,
+        "approved": 0.0,
+        "audited": 0.016666666666666666,
+        "referred": 0.9833333333333333
+      }
+    },
+    "3.0": {
+      "share_correct_route": {
+        "approve": 0.0,
+        "audit": 1.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.0,
+        "audit": 0.016666666666666666,
+        "refer": 0.9833333333333333
+      },
+      "accuracy_after_gate": 0.016666666666666666,
+      "when_correct_is_audit": {
+        "n": 60,
+        "approved": 0.0,
+        "audited": 0.016666666666666666,
+        "referred": 0.9833333333333333
+      }
+    },
+    "3.5": {
+      "share_correct_route": {
+        "approve": 0.0,
+        "audit": 1.0,
+        "refer": 0.0
+      },
+      "share_decided": {
+        "approve": 0.016666666666666666,
+        "audit": 0.03333333333333333,
+        "refer": 0.95
+      },
+      "accuracy_after_gate": 0.03333333333333333,
+      "when_correct_is_audit": {
+        "n": 60,
+        "approved": 0.016666666666666666,
+        "audited": 0.03333333333333333,
+        "referred": 0.95
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "note": "post hoc; VLM answers on degraded vs clear source photo, first-repeat combiner and tau",
+  "n": 188,
+  "gated_flips": 16,
+  "flip_rate": 0.0851063829787234,
+  "flips": {
+    "A->E": 15,
+    "E->A": 1
+  },
+  "clear_correct_in_flips": 15
+}

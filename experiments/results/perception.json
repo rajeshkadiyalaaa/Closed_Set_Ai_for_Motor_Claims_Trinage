@@ -1,0 +1,161 @@
+{
+  "d1_policy": {
+    "p1_photo_usable": {
+      "rule": "photo_unusable",
+      "n_positive": 60,
+      "auc": 0.9824290780141844,
+      "auc_ci": [
+        0.9649941258975553,
+        0.9955435083342788
+      ]
+    },
+    "p2_severity_consistent": {
+      "rule": "severity_overclaim",
+      "n_positive": 75,
+      "auc": 0.945181981981982,
+      "auc_ci": [
+        0.9178631637272471,
+        0.9665855664996117
+      ]
+    },
+    "p3_more_damage_than_reported": {
+      "rule": "scope_review",
+      "n_positive": 30,
+      "auc": 0.7841580756013745,
+      "auc_ci": [
+        0.701651318004276,
+        0.8579442623835148
+      ]
+    },
+    "p4_side_matches": {
+      "rule": "angle_mismatch",
+      "n_positive": 45,
+      "auc": 0.9608376963350785,
+      "auc_ci": [
+        0.9240864100476162,
+        0.9879445258176066
+      ]
+    },
+    "p5_amount_consistent": {
+      "rule": "amount_inflated",
+      "n_positive": 30,
+      "auc": 0.9873539518900344,
+      "auc_ci": [
+        0.9786471832192553,
+        0.9942030573897113
+      ]
+    },
+    "p6_liability_unclear": {
+      "rule": "liability_unclear",
+      "n_positive": 70,
+      "auc": 0.898125960061444,
+      "auc_ci": [
+        0.8711059009083497,
+        0.9201864949374627
+      ]
+    },
+    "p7_theft_or_total_loss": {
+      "rule": "theft_or_total_loss",
+      "n_positive": 95,
+      "auc": 1.0,
+      "auc_ci": [
+        0.9999999999999999,
+        1.0
+      ]
+    }
+  },
+  "vlm_policy": {
+    "p1_photo_usable": {
+      "rule": "photo_unusable",
+      "n_positive": 60,
+      "auc": 0.9626418439716312,
+      "auc_ci": [
+        0.9388875141258273,
+        0.9828795258622948
+      ]
+    },
+    "p2_severity_consistent": {
+      "rule": "severity_overclaim",
+      "n_positive": 75,
+      "auc": 0.917218018018018,
+      "auc_ci": [
+        0.8929015348356488,
+        0.9402100480416874
+      ]
+    },
+    "p3_more_damage_than_reported": {
+      "rule": "scope_review",
+      "n_positive": 30,
+      "auc": 0.6969931271477663,
+      "auc_ci": [
+        0.6202588497909973,
+        0.7739451301168382
+      ]
+    },
+    "p4_side_matches": {
+      "rule": "angle_mismatch",
+      "n_positive": 45,
+      "auc": 0.9666783013379873,
+      "auc_ci": [
+        0.9427053376194109,
+        0.9845335071480918
+      ]
+    },
+    "p5_amount_consistent": {
+      "rule": "amount_inflated",
+      "n_positive": 30,
+      "auc": 0.9803092783505155,
+      "auc_ci": [
+        0.9733324607329842,
+        0.9870015258253794
+      ]
+    },
+    "p6_liability_unclear": {
+      "rule": "liability_unclear",
+      "n_positive": 70,
+      "auc": 0.9392626728110598,
+      "auc_ci": [
+        0.9225231060117307,
+        0.9529996160874071
+      ]
+    },
+    "p7_theft_or_total_loss": {
+      "rule": "theft_or_total_loss",
+      "n_positive": 95,
+      "auc": 1.0,
+      "auc_ci": [
+        0.9999999999999999,
+        1.0
+      ]
+    }
+  },
+  "d1_generic": {
+    "g2_photo_clear": {
+      "rule": "photo_unusable",
+      "n_positive": 60,
+      "auc": 0.974982269503546,
+      "auc_ci": [
+        0.9589890178112037,
+        0.9893073063305777
+      ]
+    },
+    "g1_damage_match": {
+      "rule": "severity_overclaim",
+      "n_positive": 75,
+      "auc": 0.9041873873873875,
+      "auc_ci": [
+        0.8572177329609664,
+        0.9417958723305797
+      ]
+    },
+    "g4_amount_match": {
+      "rule": "amount_inflated",
+      "n_positive": 30,
+      "auc": 0.9342955326460481,
+      "auc_ci": [
+        0.9061399845064395,
+        0.9600132231936357
+      ]
+    }
+  }
+}

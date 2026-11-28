@@ -1,0 +1,19 @@
+{
+  "mild_n": 188,
+  "mild_route_flip_rate": 0.09042553191489362,
+  "mild_gated_flip_rate": 0.1595744680851064,
+  "mild_gated_flips": {
+    "A->E": 23,
+    "R->E": 4,
+    "E->A": 3
+  },
+  "mild_acc_degraded": 0.8191489361702128,
+  "mild_acc_clear": 0.8776595744680851,
+  "mild_p1_mean_degraded": 0.6832306785667237,
+  "mild_p1_mean_clear": 0.8088702830556584,
+  "severe_n": 60,
+  "severe_escalated_rate": 1.0,
+  "severe_clear_route_matches_base": 0.75,
+  "severe_p1_mean_degraded": 0.23704998376642755,
+  "severe_p1_mean_clear": 0.7851106474759059
+}

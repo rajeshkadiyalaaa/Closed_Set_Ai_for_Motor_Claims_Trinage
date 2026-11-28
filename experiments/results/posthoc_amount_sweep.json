@@ -1,0 +1,54 @@
+{
+  "note": "exploratory; 60 approvable clear-photo claims; amount = f x reference cost of reported severity; policy audits above 2.5x. Combiner fitted on all 1,000 original cases; tau = 0.90.",
+  "n_claims": 60,
+  "by_factor": {
+    "1.0": {
+      "mean_p_amount_consistent": 0.4339026692704874,
+      "share_predicted_audit": 0.03333333333333333,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.6
+    },
+    "1.5": {
+      "mean_p_amount_consistent": 0.3271919679244191,
+      "share_predicted_audit": 0.016666666666666666,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.5833333333333334
+    },
+    "2.0": {
+      "mean_p_amount_consistent": 0.19722290677957688,
+      "share_predicted_audit": 0.08333333333333333,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.2
+    },
+    "2.25": {
+      "mean_p_amount_consistent": 0.21103096993939457,
+      "share_predicted_audit": 0.15,
+      "share_gated_audit": 0.0,
+      "share_gated_approve": 0.08333333333333333
+    },
+    "2.5": {
+      "mean_p_amount_consistent": 0.18215556686218312,
+      "share_predicted_audit": 0.3333333333333333,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.016666666666666666
+    },
+    "2.75": {
+      "mean_p_amount_consistent": 0.17303661108512228,
+      "share_predicted_audit": 0.36666666666666664,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.0
+    },
+    "3.0": {
+      "mean_p_amount_consistent": 0.1371978929206432,
+      "share_predicted_audit": 0.45,
+      "share_gated_audit": 0.016666666666666666,
+      "share_gated_approve": 0.0
+    },
+    "3.5": {
+      "mean_p_amount_consistent": 0.1342788802996252,
+      "share_predicted_audit": 0.5166666666666667,
+      "share_gated_audit": 0.03333333333333333,
+      "share_gated_approve": 0.016666666666666666
+    }
+  }
+}

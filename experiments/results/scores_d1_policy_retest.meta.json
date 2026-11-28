@@ -1,0 +1,12 @@
+{
+  "tag": "d1_policy_retest",
+  "system": "decision",
+  "qset": "policy",
+  "drop": "none",
+  "image_source": "dataset",
+  "cases": "test",
+  "n_requested": 200,
+  "n_scored": 200,
+  "call_failures": [],
+  "parse_failures": []
+}

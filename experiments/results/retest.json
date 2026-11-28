@@ -1,0 +1,22 @@
+{
+  "n": 200,
+  "identical_responses": 200,
+  "route_answer_agreement": 1.0,
+  "combiner_route_agreement": 1.0,
+  "gated_agreement": 1.0,
+  "gated_flips": {},
+  "automated_first_run": 47,
+  "max_abs_answer_change": {
+    "p0_route:auto_approve": 0.0,
+    "p0_route:fraud_audit": 0.0,
+    "p0_route:escalate_human": 0.0,
+    "p1_photo_usable": 0.0,
+    "p2_severity_consistent": 0.0,
+    "p3_more_damage_than_reported": 0.0,
+    "p4_side_matches": 0.0,
+    "p5_amount_consistent": 0.0,
+    "p6_liability_unclear": 0.0,
+    "p7_theft_or_total_loss": 0.0
+  },
+  "max_abs_combiner_prob_change": 0.0
+}

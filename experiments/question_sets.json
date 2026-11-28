@@ -1,0 +1,41 @@
+{
+  "policy": {
+    "instruction": "You are a motor insurance claims assessor applying the insurer's handling policy to one first-party vehicle damage claim. The photograph shows the claimed vehicle; the claim description and claim figures follow. Policy: a claim is fast-tracked for approval only if the photograph is usable, the visible damage matches the reported severity (trivial damage: small localized damage; minor damage: localized or moderate damage) and the damaged side of the vehicle matches the reported collision type, the claimed repair amount fits the reported severity, the claim is not a theft or total loss, liability is clear, and the amount is at most USD 10,000. A claim is referred to fraud audit if the photograph shows much less damage than a reported major-damage claim, shows a different side of the vehicle than the reported collision, or the claimed amount is far above what the reported severity would cost. All other claims are escalated to a human assessor, including unusable photographs, thefts, total losses, damage clearly greater than reported, multi-vehicle collisions with an unknown police report status, and claims too large for fast-track handling. Answer each question using only this evidence.",
+    "questions": {
+      "p0_route": {
+        "type": "choice",
+        "instructions": "Under the policy, which handling route does this claim require?",
+        "criteria": {
+          "auto_approve": "Approve (fast-track): every fast-track condition of the policy is met.",
+          "fraud_audit": "Fraud audit: the photograph or the claimed amount contradicts the claim as described in the policy.",
+          "escalate_human": "Escalate to a human assessor: the policy requires a person to decide this claim."
+        }
+      },
+      "p1_photo_usable": {"type": "noul", "instructions": "Is the photograph clear, well lit and complete enough to assess the damage?"},
+      "p2_severity_consistent": {"type": "noul", "instructions": "Is the damage visible in the photograph consistent with the severity reported in the claim description?"},
+      "p3_more_damage_than_reported": {"type": "noul", "instructions": "Does the photograph show damage clearly more extensive than the reported severity?"},
+      "p4_side_matches": {"type": "noul", "instructions": "Does the photograph show the side of the vehicle (front, rear or side) that matches the reported collision type? Answer yes if the collision type is not applicable."},
+      "p5_amount_consistent": {"type": "noul", "instructions": "Is the claimed repair amount consistent with the reported severity of the damage?"},
+      "p6_liability_unclear": {"type": "noul", "instructions": "Are several vehicles involved while the police report status is unknown?"},
+      "p7_theft_or_total_loss": {"type": "noul", "instructions": "Is this a vehicle theft or a total-loss claim?"}
+    }
+  },
+  "generic": {
+    "instruction": "You are assessing a motor insurance claim. The photograph shows the claimed vehicle. The claim description and claim figures follow. Answer each question using only this evidence.",
+    "questions": {
+      "g0_route": {
+        "type": "choice",
+        "instructions": "Which handling route does this claim require?",
+        "criteria": {
+          "auto_approve": "Approve: the evidence is clear, complete and consistent.",
+          "fraud_audit": "Fraud audit: the photograph and the claim disagree, or the claim appears inflated.",
+          "escalate_human": "Escalate to a human: the evidence is too unclear or incomplete to decide."
+        }
+      },
+      "g1_damage_match": {"type": "noul", "instructions": "Is the damage visible in the photograph consistent with the severity reported in the claim description?"},
+      "g2_photo_clear": {"type": "noul", "instructions": "Is the photograph clear, well lit and complete enough to judge the extent of the damage?"},
+      "g3_details_complete": {"type": "noul", "instructions": "Are the claim details complete and unambiguous?"},
+      "g4_amount_match": {"type": "noul", "instructions": "Is the claimed amount consistent with the reported severity and incident type?"}
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "note": "post hoc: delay gap (women minus men) among approvable claims, rules + decision model",
+  "gap_by_repeat": [
+    0.029713842775014543,
+    0.03966152057360636,
+    0.015438279180931463,
+    0.03975841353917703,
+    -0.045055228990375285
+  ],
+  "mean": 0.015903365415670823
+}

@@ -1,0 +1,21 @@
+{
+  "note": "post hoc: the frozen confirmatory family (declared for the fixed split) applied to the CV contrasts",
+  "family": {
+    "S-policy - B4 (acc)": {
+      "p": 0.540658882864877,
+      "holm_p": 0.540658882864877
+    },
+    "S-policy - VLM (acc)": {
+      "p": 0.029415766401043927,
+      "holm_p": 0.05883153280208785
+    },
+    "S-policy - B3 (acc)": {
+      "p": 1.7534489928696018e-10,
+      "holm_p": 7.013795971478407e-10
+    },
+    "S-policy - B1 (acc)": {
+      "p": 0.00014094834304064757,
+      "holm_p": 0.00042284502912194274
+    }
+  }
+}

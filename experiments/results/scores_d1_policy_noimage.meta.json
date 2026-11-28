@@ -1,0 +1,12 @@
+{
+  "tag": "d1_policy_noimage",
+  "system": "decision",
+  "qset": "policy",
+  "drop": "image",
+  "image_source": "dataset",
+  "cases": "all",
+  "n_requested": 1000,
+  "n_scored": 1000,
+  "call_failures": [],
+  "parse_failures": []
+}

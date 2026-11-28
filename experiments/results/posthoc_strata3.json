@@ -1,0 +1,359 @@
+{
+  "note": "post hoc (round-2 review, N1). Strata by true reason: approvable (reason 9, n=500); paperwork trigger (theft, total loss, inflated amount, liability; n=195); appraisal (no trigger, fast-track conditions not met; n=95); photo trigger (reasons 1,4,5,7; n=210). Gated stratum accuracies mostly reflect each group's class mix (a referral is correct for refer-class claims) and are descriptive only.",
+  "n": {
+    "approvable": 500,
+    "appraisal": 95,
+    "paperwork_trigger": 195,
+    "photo_trigger": 210
+  },
+  "systems": {
+    "S-policy": {
+      "approvable_acc": 0.949673302149681,
+      "approvable_acc_gated": 0.5629905653045681,
+      "appraisal_acc": 0.7996640329802263,
+      "appraisal_acc_gated": 0.9846564132372316,
+      "paperwork_trigger_acc": 0.7446508401373905,
+      "paperwork_trigger_acc_gated": 0.8446845754175152,
+      "photo_trigger_acc": 0.6515749875836586,
+      "photo_trigger_acc_gated": 0.4606732396096469,
+      "theft_unverifiable_acc": 1.0,
+      "total_loss_valuation_acc": 1.0,
+      "amount_inflated_acc": 0.39261904761904765,
+      "liability_unclear_acc": 0.5622305819395602,
+      "appraisal_required_acc": 0.7996640329802263,
+      "approvable_pred_approve": 0.949673302149681,
+      "approvable_pred_audit": 0.011173593654498888,
+      "approvable_pred_refer": 0.039153104195819896
+    },
+    "B4": {
+      "approvable_acc": 0.993249092318965,
+      "approvable_acc_gated": 0.7748084014994906,
+      "appraisal_acc": 0.7245154534985063,
+      "appraisal_acc_gated": 0.9863092691622103,
+      "paperwork_trigger_acc": 0.8718373814005347,
+      "paperwork_trigger_acc_gated": 0.8454255819390096,
+      "photo_trigger_acc": 0.4955923780064836,
+      "photo_trigger_acc_gated": 0.3632444022179567,
+      "theft_unverifiable_acc": 0.9955555555555555,
+      "total_loss_valuation_acc": 0.996,
+      "amount_inflated_acc": 0.8309047619047619,
+      "liability_unclear_acc": 0.7334140463939225,
+      "appraisal_required_acc": 0.7245154534985063,
+      "approvable_pred_approve": 0.993249092318965,
+      "approvable_pred_audit": 0.002380654988575781,
+      "approvable_pred_refer": 0.004370252692459199
+    },
+    "VLM": {
+      "approvable_acc": 0.9262218788283851,
+      "approvable_acc_gated": 0.6839998153975523,
+      "appraisal_acc": 0.77544290842195,
+      "appraisal_acc_gated": 0.9905969696969698,
+      "paperwork_trigger_acc": 0.7389858766196332,
+      "paperwork_trigger_acc_gated": 0.840786193581053,
+      "photo_trigger_acc": 0.553723940645805,
+      "photo_trigger_acc_gated": 0.34181962895581136,
+      "theft_unverifiable_acc": 1.0,
+      "total_loss_valuation_acc": 1.0,
+      "amount_inflated_acc": 0.25665079365079363,
+      "liability_unclear_acc": 0.6160614323756738,
+      "appraisal_required_acc": 0.77544290842195,
+      "approvable_pred_approve": 0.9262218788283851,
+      "approvable_pred_audit": 0.01082440488946854,
+      "approvable_pred_refer": 0.06295371628214627
+    },
+    "TEXT-RULE": {
+      "approvable_acc": 1.0,
+      "approvable_acc_gated": 1.0,
+      "appraisal_acc": 1.0,
+      "appraisal_acc_gated": 1.0,
+      "paperwork_trigger_acc": 1.0,
+      "paperwork_trigger_acc_gated": 1.0,
+      "photo_trigger_acc": 0.19922308187294857,
+      "photo_trigger_acc_gated": 0.19922308187294857,
+      "theft_unverifiable_acc": 1.0,
+      "total_loss_valuation_acc": 1.0,
+      "amount_inflated_acc": 1.0,
+      "liability_unclear_acc": 1.0,
+      "appraisal_required_acc": 1.0,
+      "approvable_pred_approve": 1.0,
+      "approvable_pred_audit": 0.0,
+      "approvable_pred_refer": 0.0
+    },
+    "B4T": {
+      "approvable_acc": 0.9912723177184282,
+      "approvable_acc_gated": 0.727150468076635,
+      "appraisal_acc": 0.7229731989432622,
+      "appraisal_acc_gated": 0.9879955436720143,
+      "paperwork_trigger_acc": 0.8674552275244204,
+      "paperwork_trigger_acc_gated": 0.8481624818954216,
+      "photo_trigger_acc": 0.5124742915537894,
+      "photo_trigger_acc_gated": 0.3822762179918297,
+      "theft_unverifiable_acc": 0.9955555555555555,
+      "total_loss_valuation_acc": 0.996,
+      "amount_inflated_acc": 0.7554603174603173,
+      "liability_unclear_acc": 0.7517310276582723,
+      "appraisal_required_acc": 0.7229731989432622,
+      "approvable_pred_approve": 0.9912723177184282,
+      "approvable_pred_audit": 0.002384695392616185,
+      "approvable_pred_refer": 0.006342986888955772
+    }
+  },
+  "diffs": {
+    "S-policy - B4 (approvable_acc)": {
+      "mean": -0.04357579016928382,
+      "ci": [
+        -0.06837237617402585,
+        -0.018779204164541787
+      ],
+      "p": 0.0013443200395974334
+    },
+    "S-policy - B4 (appraisal_acc)": {
+      "mean": 0.07514857948171988,
+      "ci": [
+        -0.043029779099678145,
+        0.1933269380631179
+      ],
+      "p": 0.2017936294420194
+    },
+    "S-policy - B4 (paperwork_trigger_acc)": {
+      "mean": -0.1271865412631441,
+      "ci": [
+        -0.21248517163991015,
+        -0.04188791088637807
+      ],
+      "p": 0.005159276347132427
+    },
+    "S-policy - B4 (photo_trigger_acc)": {
+      "mean": 0.15598260957717489,
+      "ci": [
+        0.04106452833486729,
+        0.2709006908194825
+      ],
+      "p": 0.009896790086176667
+    },
+    "S-policy - B4 (approvable_acc_gated)": {
+      "mean": -0.21181783619492248,
+      "ci": [
+        -0.38988224625243617,
+        -0.03375342613740881
+      ],
+      "p": 0.021711027122917816
+    },
+    "S-policy - B4 (appraisal_acc_gated)": {
+      "mean": -0.0016528559249786845,
+      "ci": [
+        -0.04626320038991823,
+        0.042957488539960856
+      ],
+      "p": 0.9396795529590022
+    },
+    "S-policy - B4 (paperwork_trigger_acc_gated)": {
+      "mean": -0.0007410065214943229,
+      "ci": [
+        -0.018393438116960308,
+        0.016911425073971663
+      ],
+      "p": 0.9316784497602314
+    },
+    "S-policy - B4 (photo_trigger_acc_gated)": {
+      "mean": 0.0974288373916902,
+      "ci": [
+        0.0051802744228156145,
+        0.1896774003605648
+      ],
+      "p": 0.03931320403687077
+    },
+    "S-policy - B4T (approvable_acc)": {
+      "mean": -0.04159901556874684,
+      "ci": [
+        -0.06444355061937299,
+        -0.018754480518120696
+      ],
+      "p": 0.0009682430752177793
+    },
+    "S-policy - B4T (appraisal_acc)": {
+      "mean": 0.07669083403696407,
+      "ci": [
+        -0.029335602570181488,
+        0.18271727064410964
+      ],
+      "p": 0.1485055782544563
+    },
+    "S-policy - B4T (paperwork_trigger_acc)": {
+      "mean": -0.12280438738702994,
+      "ci": [
+        -0.19970828515819142,
+        -0.045900489615868456
+      ],
+      "p": 0.0030433178558502225
+    },
+    "S-policy - B4T (photo_trigger_acc)": {
+      "mean": 0.1391006960298692,
+      "ci": [
+        0.031428538938521,
+        0.24677285312121738
+      ],
+      "p": 0.013507917242103453
+    },
+    "S-policy - B4T (approvable_acc_gated)": {
+      "mean": -0.16415990277206685,
+      "ci": [
+        -0.34235919501241463,
+        0.0140393894682809
+      ],
+      "p": 0.06933591214449962
+    },
+    "S-policy - B4T (appraisal_acc_gated)": {
+      "mean": -0.003339130434782609,
+      "ci": [
+        -0.05190613379375361,
+        0.045227872924188395
+      ],
+      "p": 0.8883439614509862
+    },
+    "S-policy - B4T (paperwork_trigger_acc_gated)": {
+      "mean": -0.003477906477906476,
+      "ci": [
+        -0.021010037348361897,
+        0.014054224392548944
+      ],
+      "p": 0.6858608465657083
+    },
+    "S-policy - B4T (photo_trigger_acc_gated)": {
+      "mean": 0.0783970216178172,
+      "ci": [
+        -0.009587011076475097,
+        0.16638105431210948
+      ],
+      "p": 0.07831924459469504
+    },
+    "S-policy - VLM (approvable_acc)": {
+      "mean": 0.023451423321296003,
+      "ci": [
+        -0.017092332097363917,
+        0.06399517873995592
+      ],
+      "p": 0.24422100221360796
+    },
+    "S-policy - VLM (appraisal_acc)": {
+      "mean": 0.024221124558276262,
+      "ci": [
+        -0.10911817649646374,
+        0.15756042561301628
+      ],
+      "p": 0.711021669065635
+    },
+    "S-policy - VLM (paperwork_trigger_acc)": {
+      "mean": 0.005664963517757324,
+      "ci": [
+        -0.06977339367047238,
+        0.08110332070598701
+      ],
+      "p": 0.8781282224411012
+    },
+    "S-policy - VLM (photo_trigger_acc)": {
+      "mean": 0.09785104693785357,
+      "ci": [
+        0.007897753041352748,
+        0.18780434083435438
+      ],
+      "p": 0.03424345648337638
+    },
+    "S-policy - VLM (approvable_acc_gated)": {
+      "mean": -0.12100925009298419,
+      "ci": [
+        -0.2823922299649536,
+        0.04037372977898521
+      ],
+      "p": 0.1348132348637756
+    },
+    "S-policy - VLM (appraisal_acc_gated)": {
+      "mean": -0.005940556459738047,
+      "ci": [
+        -0.04013382959981307,
+        0.02825271668033698
+      ],
+      "p": 0.7230512470655075
+    },
+    "S-policy - VLM (paperwork_trigger_acc_gated)": {
+      "mean": 0.003898381836462326,
+      "ci": [
+        -0.00949544843386221,
+        0.017292212106786862
+      ],
+      "p": 0.5536615891652474
+    },
+    "S-policy - VLM (photo_trigger_acc_gated)": {
+      "mean": 0.11885361065383553,
+      "ci": [
+        0.015516831768585718,
+        0.22219038953908532
+      ],
+      "p": 0.025952955561814588
+    },
+    "S-policy - TEXT-RULE (approvable_acc)": {
+      "mean": -0.0503266978503188,
+      "ci": [
+        -0.07329792859327747,
+        -0.027355467107360122
+      ],
+      "p": 0.0001401502759415674
+    },
+    "S-policy - TEXT-RULE (appraisal_acc)": {
+      "mean": -0.2003359670197737,
+      "ci": [
+        -0.2972752150568292,
+        -0.10339671898271816
+      ],
+      "p": 0.00026901227245491736
+    },
+    "S-policy - TEXT-RULE (paperwork_trigger_acc)": {
+      "mean": -0.2553491598626094,
+      "ci": [
+        -0.32941640523083066,
+        -0.18128191449438819
+      ],
+      "p": 2.353149026283495e-07
+    },
+    "S-policy - TEXT-RULE (photo_trigger_acc)": {
+      "mean": 0.4523519057107101,
+      "ci": [
+        0.35257592771315743,
+        0.5521278837082628
+      ],
+      "p": 1.7706862979620884e-09
+    },
+    "S-policy - TEXT-RULE (approvable_acc_gated)": {
+      "mean": -0.43700943469543185,
+      "ci": [
+        -0.6044147057734804,
+        -0.26960416361738326
+      ],
+      "p": 1.562021951972956e-05
+    },
+    "S-policy - TEXT-RULE (appraisal_acc_gated)": {
+      "mean": -0.015343586762768346,
+      "ci": [
+        -0.041220487018178716,
+        0.010533313492642025
+      ],
+      "p": 0.23291465262624267
+    },
+    "S-policy - TEXT-RULE (paperwork_trigger_acc_gated)": {
+      "mean": -0.1553154245824847,
+      "ci": [
+        -0.20500093367650457,
+        -0.10562991548846484
+      ],
+      "p": 1.1343584894143621e-06
+    },
+    "S-policy - TEXT-RULE (photo_trigger_acc_gated)": {
+      "mean": 0.26145015773669833,
+      "ci": [
+        0.17313221222098885,
+        0.3497681032524078
+      ],
+      "p": 2.602564702767794e-06
+    }
+  }
+}

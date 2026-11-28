@@ -1,0 +1,28 @@
+{
+  "note": "post hoc; decision model after the gate, all five CV repeats pooled (each claim once per repeat)",
+  "n_audited_total": 119,
+  "audit_precision": 0.8907563025210085,
+  "code_correct_among_audited": 0.6638655462184874,
+  "by_true_reason": {
+    "angle_mismatch": {
+      "audited": 68,
+      "audit_correct": 68,
+      "code_correct": 41
+    },
+    "appraisal_required": {
+      "audited": 8,
+      "audit_correct": 0,
+      "code_correct": 0
+    },
+    "eligible_fast_track": {
+      "audited": 5,
+      "audit_correct": 0,
+      "code_correct": 0
+    },
+    "severity_overclaim": {
+      "audited": 38,
+      "audit_correct": 38,
+      "code_correct": 38
+    }
+  }
+}

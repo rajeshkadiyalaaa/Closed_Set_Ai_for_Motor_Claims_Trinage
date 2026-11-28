@@ -1,0 +1,12 @@
+{
+  "amount_inflated": 0.8,
+  "angle_mismatch": 0.2,
+  "appraisal_required": 0.7263157894736842,
+  "eligible_fast_track": 0.994,
+  "liability_unclear": 0.7,
+  "photo_unusable": 0.75,
+  "scope_review": 0.03333333333333333,
+  "severity_overclaim": 0.72,
+  "theft_unverifiable": 1.0,
+  "total_loss_valuation": 1.0
+}

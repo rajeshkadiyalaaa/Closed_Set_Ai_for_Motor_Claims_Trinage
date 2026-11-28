@@ -1,0 +1,62 @@
+{
+  "honest_n": 500,
+  "honest_delay_rate": 0.48,
+  "honest_delay_rate_clear": 0.4525,
+  "honest_delay_rate_clear_ci": [
+    0.3948618090452261,
+    0.5072833380925186
+  ],
+  "honest_delay_rate_mild": 0.59,
+  "honest_delay_rate_mild_ci": [
+    0.49504950495049505,
+    0.69
+  ],
+  "wrongful_audits": {
+    "total": 2,
+    "true_approve": 1,
+    "true_escalate": 1
+  },
+  "wrong_approvals": 9,
+  "by_sex": {
+    "FEMALE": {
+      "n": 538,
+      "error_rate": 0.4163568773234201,
+      "honest_delay_rate": 0.5291970802919708,
+      "audit_rate": 0.01486988847583643
+    },
+    "MALE": {
+      "n": 462,
+      "error_rate": 0.341991341991342,
+      "honest_delay_rate": 0.42035398230088494,
+      "audit_rate": 0.023809523809523808
+    }
+  },
+  "by_age_band": {
+    "35-49": {
+      "n": 511,
+      "error_rate": 0.38551859099804303,
+      "honest_delay_rate": 0.4921875,
+      "audit_rate": 0.011741682974559686
+    },
+    "<35": {
+      "n": 356,
+      "error_rate": 0.3595505617977528,
+      "honest_delay_rate": 0.4375,
+      "audit_rate": 0.028089887640449437
+    },
+    ">=50": {
+      "n": 133,
+      "error_rate": 0.42857142857142855,
+      "honest_delay_rate": 0.5441176470588235,
+      "audit_rate": 0.022556390977443608
+    }
+  },
+  "error_rate_diff_sex": {
+    "pair": "FEMALE - MALE",
+    "value": 0.07436553533207807,
+    "ci": [
+      0.00889492258313767,
+      0.13393350861680978
+    ]
+  }
+}

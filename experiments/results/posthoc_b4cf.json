@@ -1,0 +1,14 @@
+{
+  "note": "post hoc; B4 refitted per first-repeat fold (same training data), mild cases scored with degraded vs clear source photo; gated with the fold's tau",
+  "n": 188,
+  "gated_flips": 21,
+  "flip_rate": 0.11170212765957446,
+  "flips": {
+    "A->E": 14,
+    "E->A": 4,
+    "R->E": 3
+  },
+  "clear_correct_in_flips": 17,
+  "gated_correct_clear": 0.7659574468085106,
+  "gated_correct_degraded": 0.6968085106382979
+}

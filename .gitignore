@@ -1,0 +1,18 @@
+# Licensed source data and the built benchmark (CarDD forbids redistribution; the Kaggle page states no licence)
+Orginal_Datasets/
+dataset/
+
+# Paper drafts, review notes and submission files (kept local), and archived clutter
+private/
+archive/
+
+# API key, raw API responses and local caches
+geminiapi.txt
+.env
+experiments/cache/
+
+# Python and OS files
+__pycache__/
+.DS_Store
+*.log
+.venv/

@@ -1,0 +1,229 @@
+{
+  "note": "exploratory, designed after seeing the main results",
+  "rule_share": 0.195,
+  "rule_accuracy_where_fired": 1.0,
+  "systems": {
+    "Rules + S-policy": {
+      "acc": 0.905372272880797,
+      "macro_f1": 0.8804521008782211,
+      "ece": 0.03688240090439269,
+      "brier": 0.15147033321656944,
+      "aurc": 0.03337552958970421,
+      "cost": 0.4453609505923922,
+      "coverage": 0.4845435827072147,
+      "straight_through": 0.4175641134789511,
+      "audit_share": 0.06697946922826369,
+      "wrong_approvals": 4.48,
+      "wrongful_audits": 1.4,
+      "per_reason_acc_repeat0": {
+        "amount_inflated": 1.0,
+        "angle_mismatch": 0.7555555555555555,
+        "appraisal_required": 0.7894736842105263,
+        "eligible_fast_track": 0.98,
+        "liability_unclear": 1.0,
+        "photo_unusable": 0.8833333333333333,
+        "scope_review": 0.06666666666666667,
+        "severity_overclaim": 0.7733333333333333,
+        "theft_unverifiable": 1.0,
+        "total_loss_valuation": 1.0
+      }
+    },
+    "Rules + VLM": {
+      "acc": 0.8861786856970889,
+      "macro_f1": 0.850328911463457,
+      "ece": 0.038423421003411916,
+      "brier": 0.17513866402282285,
+      "aurc": 0.056465298397774394,
+      "cost": 0.4580298914246475,
+      "coverage": 0.554736759488506,
+      "straight_through": 0.4891563634634537,
+      "audit_share": 0.06558039602505214,
+      "wrong_approvals": 6.28,
+      "wrongful_audits": 0.72,
+      "per_reason_acc_repeat0": {
+        "amount_inflated": 1.0,
+        "angle_mismatch": 0.8222222222222222,
+        "appraisal_required": 0.7578947368421053,
+        "eligible_fast_track": 0.976,
+        "liability_unclear": 1.0,
+        "photo_unusable": 0.8166666666666667,
+        "scope_review": 0.06666666666666667,
+        "severity_overclaim": 0.6,
+        "theft_unverifiable": 1.0,
+        "total_loss_valuation": 1.0
+      }
+    },
+    "Rules + B4": {
+      "acc": 0.8719531819400654,
+      "macro_f1": 0.8228899552387712,
+      "ece": 0.06939405901449845,
+      "brier": 0.19428211629541148,
+      "aurc": 0.036860500718726825,
+      "cost": 0.4232722057088861,
+      "coverage": 0.5315624599438515,
+      "straight_through": 0.4863976958069228,
+      "audit_share": 0.04516476413692873,
+      "wrong_approvals": 5.36,
+      "wrongful_audits": 0.4,
+      "per_reason_acc_repeat0": {
+        "amount_inflated": 1.0,
+        "angle_mismatch": 0.26666666666666666,
+        "appraisal_required": 0.6210526315789474,
+        "eligible_fast_track": 1.0,
+        "liability_unclear": 1.0,
+        "photo_unusable": 0.7333333333333333,
+        "scope_review": 0.0,
+        "severity_overclaim": 0.8533333333333334,
+        "theft_unverifiable": 1.0,
+        "total_loss_valuation": 1.0
+      }
+    },
+    "Rules + B3": {
+      "acc": 0.8295818648318257,
+      "macro_f1": 0.6947748542784195,
+      "ece": 0.10141891050519872,
+      "brier": 0.28528425072596275,
+      "aurc": 0.022497809846337046,
+      "cost": 0.35531611105785665,
+      "coverage": 0.4613476865976908,
+      "straight_through": 0.4275822345023866,
+      "audit_share": 0.03376545209530417,
+      "wrong_approvals": 2.8,
+      "wrongful_audits": 0.56,
+      "per_reason_acc_repeat0": {
+        "amount_inflated": 1.0,
+        "angle_mismatch": 0.044444444444444446,
+        "appraisal_required": 0.9473684210526315,
+        "eligible_fast_track": 0.946,
+        "liability_unclear": 1.0,
+        "photo_unusable": 0.9,
+        "scope_review": 0.26666666666666666,
+        "severity_overclaim": 0.0,
+        "theft_unverifiable": 1.0,
+        "total_loss_valuation": 1.0
+      }
+    }
+  },
+  "diffs": {
+    "Rules+S-policy - Rules+B4 (acc)": {
+      "mean": 0.03341909094073163,
+      "ci": [
+        0.009140687757544157,
+        0.0576974941239191
+      ],
+      "p": 0.009026258432755093
+    },
+    "Rules+S-policy - Rules+B4 (macro_f1)": {
+      "mean": 0.05756214563944995,
+      "ci": [
+        0.019747636856250396,
+        0.0953766544226495
+      ],
+      "p": 0.004421142825443236
+    },
+    "Rules+S-policy - Rules+B4 (cost)": {
+      "mean": 0.022088744883506227,
+      "ci": [
+        -0.06504628977064025,
+        0.1092237795376527
+      ],
+      "p": 0.6056335152861634
+    },
+    "Rules+S-policy - Rules+VLM (acc)": {
+      "mean": 0.01919358718370812,
+      "ci": [
+        -0.003023567299633767,
+        0.041410741667050006
+      ],
+      "p": 0.08723748244139404
+    },
+    "Rules+S-policy - Rules+VLM (macro_f1)": {
+      "mean": 0.030123189414764065,
+      "ci": [
+        -0.0033608497576682536,
+        0.06360722858719639
+      ],
+      "p": 0.07566440076814207
+    },
+    "Rules+S-policy - Rules+VLM (cost)": {
+      "mean": -0.01266894083225521,
+      "ci": [
+        -0.06603686802374109,
+        0.040698986359230666
+      ],
+      "p": 0.6286209154002658
+    },
+    "Rules+S-policy - Rules+B3 (acc)": {
+      "mean": 0.07579040804897132,
+      "ci": [
+        0.050288533386146986,
+        0.10129228271179565
+      ],
+      "p": 2.4541929300903976e-06
+    },
+    "Rules+S-policy - Rules+B3 (macro_f1)": {
+      "mean": 0.18567724659980164,
+      "ci": [
+        0.1497411676179656,
+        0.22161332558163768
+      ],
+      "p": 1.380518540310871e-10
+    },
+    "Rules+S-policy - Rules+B3 (cost)": {
+      "mean": 0.0900448395345356,
+      "ci": [
+        -0.010739418462750616,
+        0.1908290975318218
+      ],
+      "p": 0.07756819009438333
+    },
+    "Rules+S-policy - S-policy alone (acc)": {
+      "mean": 0.07356753100645701,
+      "ci": [
+        0.05441833055692702,
+        0.092716731455987
+      ],
+      "p": 3.6932563677998285e-08
+    },
+    "Rules+S-policy - S-policy alone (macro_f1)": {
+      "mean": 0.0944182694204986,
+      "ci": [
+        0.06778705015799544,
+        0.12104948868300175
+      ],
+      "p": 1.474043865821196e-07
+    },
+    "Rules+S-policy - S-policy alone (cost)": {
+      "mean": -0.06640964048165376,
+      "ci": [
+        -0.15975865431172254,
+        0.02693937334841502
+      ],
+      "p": 0.1550126931483825
+    },
+    "Rules+B4 - B4 alone (acc)": {
+      "mean": 0.03216425238616709,
+      "ci": [
+        0.007151597317767842,
+        0.057176907454566335
+      ],
+      "p": 0.013892923731986894
+    },
+    "Rules+B4 - B4 alone (macro_f1)": {
+      "mean": 0.043961573377119756,
+      "ci": [
+        0.00922592543651047,
+        0.07869722131772905
+      ],
+      "p": 0.015281076479395814
+    },
+    "Rules+B4 - B4 alone (cost)": {
+      "mean": -0.07136338736454151,
+      "ci": [
+        -0.1576703165006651,
+        0.01494354177158208
+      ],
+      "p": 0.10081512032069792
+    }
+  }
+}

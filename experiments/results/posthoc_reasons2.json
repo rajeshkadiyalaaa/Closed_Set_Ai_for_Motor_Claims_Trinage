@@ -1,0 +1,13 @@
+{
+  "note": "post hoc, decision model, first CV repeat, after the gate",
+  "n_audited": 19,
+  "code_correct_among_audited": 0.6842105263157895,
+  "audited_true_audit_class": 17,
+  "code_correct_among_correct_audits": 0.7647058823529411,
+  "n_referred": 712,
+  "referred_approvable": 239,
+  "referred_approvable_with_trigger_code": 1.0,
+  "route_vs_code_disagree_nonapprove": 0.466484268125855,
+  "code_max_score_referred_approvable_median": 0.763076134656703,
+  "code_max_score_trigger_cases_median": 0.8902383674281261
+}

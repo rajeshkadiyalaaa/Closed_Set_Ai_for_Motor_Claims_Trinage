@@ -1,0 +1,49 @@
+{
+  "note": "post hoc trace of the exploratory sex gap (decision model, delay averaged over 5 repeats, approvable claims)",
+  "gap_unadjusted": 0.07361281570957978,
+  "adjusted_one_at_a_time": {
+    "p1_photo_usable": 0.05844702112150862,
+    "p2_severity_consistent": 0.058932061399367464,
+    "p3_more_damage_than_reported": 0.06583257863237177,
+    "p4_side_matches": 0.07472455565322893,
+    "p5_amount_consistent": 0.07068398976438163,
+    "p6_liability_unclear": 0.0525566756223592,
+    "p7_theft_or_total_loss": 0.08032743759539934,
+    "mild": 0.0693615902610667
+  },
+  "answer_means_by_sex": {
+    "p1_photo_usable": {
+      "female": 0.8121076227220766,
+      "male": 0.8235879267207785
+    },
+    "p2_severity_consistent": {
+      "female": 0.6645482698041536,
+      "male": 0.6815857644032428
+    },
+    "p3_more_damage_than_reported": {
+      "female": 0.29767582037861157,
+      "male": 0.2753640462653081
+    },
+    "p4_side_matches": {
+      "female": 0.8867364082548594,
+      "male": 0.883540501052917
+    },
+    "p5_amount_consistent": {
+      "female": 0.4838857515463436,
+      "male": 0.49635466093534203
+    },
+    "p6_liability_unclear": {
+      "female": 0.23833933608955726,
+      "male": 0.21280594948884562
+    },
+    "p7_theft_or_total_loss": {
+      "female": 0.1356983034388498,
+      "male": 0.13810785716713186
+    },
+    "mild": {
+      "female": 0.21532846715328466,
+      "male": 0.18141592920353983
+    }
+  },
+  "gap_adjusted_all_7_checks": 0.04998049253224715
+}

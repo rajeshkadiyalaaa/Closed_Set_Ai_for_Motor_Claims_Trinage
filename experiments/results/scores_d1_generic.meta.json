@@ -1,0 +1,12 @@
+{
+  "tag": "d1_generic",
+  "system": "decision",
+  "qset": "generic",
+  "drop": "none",
+  "image_source": "dataset",
+  "cases": "all",
+  "n_requested": 1000,
+  "n_scored": 1000,
+  "call_failures": [],
+  "parse_failures": []
+}

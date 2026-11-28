@@ -1,0 +1,19 @@
+{
+  "note": "exploratory; claim-level label permutation, 10,000 draws, two-sided",
+  "n_permutations": 10000,
+  "S-policy": {
+    "observed_gap": 0.0736128157095795,
+    "p_two_sided": 0.0881,
+    "perm_95pct_abs_gap": 0.0842528765792507
+  },
+  "VLM": {
+    "observed_gap": 0.027582197532459107,
+    "p_two_sided": 0.551,
+    "perm_95pct_abs_gap": 0.08944582503309707
+  },
+  "B4": {
+    "observed_gap": -0.029914088237193992,
+    "p_two_sided": 0.3093,
+    "perm_95pct_abs_gap": 0.05682858289843435
+  }
+}

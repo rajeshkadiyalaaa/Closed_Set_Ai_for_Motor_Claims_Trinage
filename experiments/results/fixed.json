@@ -1,0 +1,230 @@
+{
+  "test_n": 200,
+  "escalate_all_cost": 0.65,
+  "systems": {
+    "S-policy": {
+      "acc": 0.78,
+      "macro_f1": 0.7266494266773331,
+      "ece": 0.06791023732664979,
+      "brier": 0.2761238693734645,
+      "aurc": 0.06919738206486424,
+      "cost": 0.47,
+      "coverage": 0.235,
+      "straight_through": 0.235,
+      "audit_share": 0.0,
+      "wrong_approvals": 1,
+      "wrongful_audits": 0,
+      "C": 10,
+      "tau": 0.95,
+      "acc_ci_group_bootstrap": [
+        0.7193877551020408,
+        0.841025641025641
+      ]
+    },
+    "S-zero": {
+      "acc": 0.61,
+      "macro_f1": 0.5931770487770022,
+      "ece": 0.15112287083415082,
+      "brier": 0.5933453344421169,
+      "aurc": 0.267776860972567,
+      "cost": 0.625,
+      "coverage": 0.025,
+      "straight_through": 0.0,
+      "audit_share": 0.025,
+      "wrong_approvals": 0,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 0.95,
+      "acc_ci_group_bootstrap": [
+        0.5373042423351224,
+        0.6834301038873121
+      ]
+    },
+    "S-generic": {
+      "acc": 0.67,
+      "macro_f1": 0.614427571976658,
+      "ece": 0.0606543126852499,
+      "brier": 0.43296473430014504,
+      "aurc": 0.13068238048450062,
+      "cost": 0.585,
+      "coverage": 0.175,
+      "straight_through": 0.175,
+      "audit_share": 0.0,
+      "wrong_approvals": 2,
+      "wrongful_audits": 0,
+      "C": 100,
+      "tau": 0.8,
+      "acc_ci_group_bootstrap": [
+        0.6040347677473663,
+        0.7360406091370558
+      ]
+    },
+    "VLM": {
+      "acc": 0.765,
+      "macro_f1": 0.7046825396825397,
+      "ece": 0.016220925763928397,
+      "brier": 0.2915734980477944,
+      "aurc": 0.1172628127431588,
+      "cost": 0.5,
+      "coverage": 0.37,
+      "straight_through": 0.36,
+      "audit_share": 0.01,
+      "wrong_approvals": 4,
+      "wrongful_audits": 0,
+      "C": 10,
+      "tau": 0.9,
+      "acc_ci_group_bootstrap": [
+        0.7036990508096036,
+        0.8247487113402061
+      ]
+    },
+    "VLM-zero": {
+      "acc": 0.665,
+      "macro_f1": 0.6562881290913366,
+      "ece": 0.2564999999999999,
+      "brier": 0.591199,
+      "aurc": 0.25433770839707665,
+      "cost": 0.725,
+      "coverage": 0.31,
+      "straight_through": 0.17,
+      "audit_share": 0.14,
+      "wrong_approvals": 2,
+      "wrongful_audits": 11,
+      "C": null,
+      "tau": 0.95,
+      "acc_ci_group_bootstrap": [
+        0.5911330049261084,
+        0.7373799879987998
+      ]
+    },
+    "B1": {
+      "acc": 0.78,
+      "macro_f1": 0.6376544446670674,
+      "ece": 0.04519915476460076,
+      "brier": 0.30977817277475705,
+      "aurc": 0.1585231276577338,
+      "cost": 0.65,
+      "coverage": 0.0,
+      "straight_through": 0.0,
+      "audit_share": 0.0,
+      "wrong_approvals": 0,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 1.0,
+      "acc_ci_group_bootstrap": [
+        0.7232953696788649,
+        0.8333333333333334
+      ]
+    },
+    "B2": {
+      "acc": 0.63,
+      "macro_f1": 0.5511539544047284,
+      "ece": 0.13760010734200478,
+      "brier": 0.524945226479733,
+      "aurc": 0.3540172749764071,
+      "cost": 0.65,
+      "coverage": 0.0,
+      "straight_through": 0.0,
+      "audit_share": 0.0,
+      "wrong_approvals": 0,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 1.0,
+      "acc_ci_group_bootstrap": [
+        0.5612244897959183,
+        0.6966932874589864
+      ]
+    },
+    "B3": {
+      "acc": 0.64,
+      "macro_f1": 0.48572292800967937,
+      "ece": 0.0756963948905468,
+      "brier": 0.5096669244165031,
+      "aurc": 0.34981441028786225,
+      "cost": 0.735,
+      "coverage": 0.02,
+      "straight_through": 0.02,
+      "audit_share": 0.0,
+      "wrong_approvals": 2,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 0.9,
+      "acc_ci_group_bootstrap": [
+        0.570689393939394,
+        0.701503300803674
+      ]
+    },
+    "B4": {
+      "acc": 0.865,
+      "macro_f1": 0.8188216537126195,
+      "ece": 0.02145094886422158,
+      "brier": 0.20076044141678814,
+      "aurc": 0.07143564936206577,
+      "cost": 0.58,
+      "coverage": 0.4,
+      "straight_through": 0.395,
+      "audit_share": 0.005,
+      "wrong_approvals": 6,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 0.95,
+      "acc_ci_group_bootstrap": [
+        0.8181699810606061,
+        0.9081644976831312
+      ]
+    },
+    "TEXT-RULE": {
+      "acc": 0.83,
+      "macro_f1": 0.6883116883116882,
+      "ece": 0.17000000000000004,
+      "brier": 0.34,
+      "aurc": 0.09356427277588183,
+      "cost": 0.62,
+      "coverage": 0.58,
+      "straight_through": 0.55,
+      "audit_share": 0.03,
+      "wrong_approvals": 10,
+      "wrongful_audits": 0,
+      "C": null,
+      "tau": 0.0,
+      "acc_ci_group_bootstrap": [
+        0.7777640264026403,
+        0.8786444542512504
+      ]
+    }
+  },
+  "mcnemar_confirmatory": [
+    {
+      "a": "S-policy",
+      "b": "B4",
+      "a_only": 12,
+      "b_only": 29,
+      "p": 0.011507789735333063,
+      "holm_p": 0.03452336920599919
+    },
+    {
+      "a": "S-policy",
+      "b": "VLM",
+      "a_only": 17,
+      "b_only": 14,
+      "p": 0.720100131817162,
+      "holm_p": 1.0
+    },
+    {
+      "a": "S-policy",
+      "b": "B3",
+      "a_only": 46,
+      "b_only": 18,
+      "p": 0.0006173782640671298,
+      "holm_p": 0.0024695130562685194
+    },
+    {
+      "a": "S-policy",
+      "b": "B1",
+      "a_only": 23,
+      "b_only": 23,
+      "p": 1.0,
+      "holm_p": 1.0
+    }
+  ]
+}

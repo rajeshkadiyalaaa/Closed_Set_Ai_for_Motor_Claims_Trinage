@@ -1,0 +1,12 @@
+{
+  "tag": "d1_policy_clearcf",
+  "system": "decision",
+  "qset": "policy",
+  "drop": "none",
+  "image_source": "clear_source",
+  "cases": "mild_and_unusable",
+  "n_requested": 248,
+  "n_scored": 248,
+  "call_failures": [],
+  "parse_failures": []
+}

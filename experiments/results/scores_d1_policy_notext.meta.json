@@ -1,0 +1,12 @@
+{
+  "tag": "d1_policy_notext",
+  "system": "decision",
+  "qset": "policy",
+  "drop": "text",
+  "image_source": "dataset",
+  "cases": "all",
+  "n_requested": 1000,
+  "n_scored": 1000,
+  "call_failures": [],
+  "parse_failures": []
+}

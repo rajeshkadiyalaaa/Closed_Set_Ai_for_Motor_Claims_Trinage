@@ -1,0 +1,333 @@
+{
+  "dataset_version": "v2.1",
+  "seed": 2027,
+  "paths": {
+    "claims_csv": "Version_2/Orginal_Datasets/insurance_claims.csv",
+    "cardd_coco_dir": "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO",
+    "image_info_xlsx": "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO/annotations/image_info.xlsx",
+    "build_dir": "Version_2/dataset_build",
+    "output_dir": "Version_2/dataset"
+  },
+  "source_sha256": {
+    "Version_2/Orginal_Datasets/insurance_claims.csv": "be11b9370c0cda353a4519832803d07bb90a494e91dfd9d56a85aa4093ba5378",
+    "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO/annotations/instances_train2017.json": "175052757f0c85a5fe7bf3d0f3d3b27fcfd5e2d7ed0246309f5ea1864ee9637a",
+    "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO/annotations/instances_val2017.json": "25d445e2da4d86a14390d419d8147a1ace97f8f71f2e37cd2e7c6be79398a8d2",
+    "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO/annotations/instances_test2017.json": "130cde81a32820cd83091e78bdbce236753c7675306da004b88bf54bad130a71",
+    "Version_2/Orginal_Datasets/CarDD_release/CarDD_COCO/annotations/image_info.xlsx": "37887ea5926b506a5aecaa6cfa4dc4d8f05c473e830e2b76855b46a1510015c4"
+  },
+  "size": {
+    "n_cases": 1000,
+    "max_uses_per_claim_row": 2,
+    "each_image_used_once": true,
+    "reuse_only_after_eligible_rows_exhausted": true,
+    "max_unused_eligible_rows_when_reusing": 10,
+    "min_unique_claim_rows": 660
+  },
+  "labels": [
+    "Auto-Approve",
+    "Reject_Fraud_Audit",
+    "Escalate_Human"
+  ],
+  "class_targets": {
+    "Auto-Approve": 500,
+    "Reject_Fraud_Audit": 150,
+    "Escalate_Human": 350
+  },
+  "reason_targets": {
+    "eligible_fast_track": 500,
+    "severity_overclaim": 75,
+    "angle_mismatch": 45,
+    "amount_inflated": 30,
+    "photo_unusable": 60,
+    "theft_unverifiable": 45,
+    "total_loss_valuation": 50,
+    "scope_review": 30,
+    "liability_unclear": 70,
+    "appraisal_required": 95
+  },
+  "reason_to_label": {
+    "eligible_fast_track": "Auto-Approve",
+    "severity_overclaim": "Reject_Fraud_Audit",
+    "angle_mismatch": "Reject_Fraud_Audit",
+    "amount_inflated": "Reject_Fraud_Audit",
+    "photo_unusable": "Escalate_Human",
+    "theft_unverifiable": "Escalate_Human",
+    "total_loss_valuation": "Escalate_Human",
+    "scope_review": "Escalate_Human",
+    "liability_unclear": "Escalate_Human",
+    "appraisal_required": "Escalate_Human"
+  },
+  "rule_precedence": [
+    "photo_unusable",
+    "theft_unverifiable",
+    "total_loss_valuation",
+    "severity_overclaim",
+    "angle_mismatch",
+    "amount_inflated",
+    "scope_review",
+    "liability_unclear",
+    "eligible_fast_track",
+    "appraisal_required"
+  ],
+  "min_share_single_trigger": 0.95,
+  "min_photo_unusable_otherwise_approvable": 0.3,
+  "extent": {
+    "surface_types": [
+      "dent",
+      "scratch"
+    ],
+    "structural_types": [
+      "crack",
+      "glass shatter",
+      "lamp broken",
+      "tire flat"
+    ],
+    "localized_max_area": 0.08,
+    "localized_max_instances": 2,
+    "extensive_min_area": 0.3,
+    "extensive_min_area_with_structural_type": 0.15,
+    "moderate_min_area": 0.12,
+    "moderate_max_area": 0.25,
+    "area_tolerance_for_verification": 0.002
+  },
+  "severity_compatible_extent": {
+    "Trivial Damage": [
+      "localized"
+    ],
+    "Minor Damage": [
+      "localized",
+      "moderate"
+    ],
+    "Major Damage": [
+      "extensive"
+    ],
+    "Total Loss": [
+      "extensive"
+    ]
+  },
+  "photo_angles_allowed": [
+    "front",
+    "rear",
+    "side"
+  ],
+  "collision_to_angle": {
+    "Front Collision": "front",
+    "Rear Collision": "rear",
+    "Side Collision": "side",
+    "?": null
+  },
+  "reference_extent_by_severity": {
+    "Trivial Damage": "localized",
+    "Minor Damage": "moderate",
+    "Major Damage": "extensive",
+    "Total Loss": "extensive"
+  },
+  "amounts": {
+    "median_by_extent": {
+      "localized": 2500,
+      "moderate": 5000,
+      "extensive": 12000
+    },
+    "lognormal_sigma": 0.35,
+    "normal_clip_ratio": [
+      0.5,
+      2.0
+    ],
+    "inflation_factor_range": [
+      3.0,
+      4.6
+    ],
+    "inflation_detect_ratio": 2.5,
+    "fast_track_limit": 10000,
+    "min_margin_over_deductible": 200,
+    "round_to": 10,
+    "max_redraws": 50
+  },
+  "degradation": {
+    "mild_share_per_label": 0.2,
+    "mild_share_tolerance": 0.03,
+    "op_share_tolerance": 0.1,
+    "mild_ops": {
+      "blur": {
+        "radius": [
+          2.0,
+          3.0
+        ]
+      },
+      "low_light": {
+        "factor": [
+          0.55,
+          0.7
+        ]
+      },
+      "jpeg": {
+        "quality": [
+          12,
+          20
+        ]
+      }
+    },
+    "severe_ops": {
+      "blur": {
+        "radius": [
+          14.0,
+          20.0
+        ]
+      },
+      "low_light": {
+        "factor": [
+          0.18,
+          0.28
+        ]
+      },
+      "corner_crop": {
+        "keep_area_fraction": [
+          0.15,
+          0.22
+        ],
+        "corners": [
+          "top_left",
+          "top_right",
+          "bottom_left",
+          "bottom_right"
+        ]
+      }
+    },
+    "output_jpeg_quality": 95
+  },
+  "splits": {
+    "fractions": {
+      "train": 0.6,
+      "val": 0.2,
+      "test": 0.2
+    },
+    "size_tolerance": 0.02,
+    "label_share_tolerance": 0.03
+  },
+  "text_template": "The incident type was {incident_type}. The collision type was {collision_type}. The reported severity was {reported_severity}. The police report status was {police_report}. The authorities contacted were {authorities}. Property damage was reported as {property_damage}.",
+  "text_value_maps": {
+    "collision_type": {
+      "Front Collision": "front collision",
+      "Rear Collision": "rear collision",
+      "Side Collision": "side collision",
+      "?": "not applicable"
+    },
+    "police_report": {
+      "YES": "available",
+      "NO": "not available",
+      "?": "unknown"
+    },
+    "property_damage": {
+      "YES": "yes",
+      "NO": "no",
+      "?": "unknown"
+    },
+    "authorities_missing": "none"
+  },
+  "numeric_input_fields": {
+    "claimed_repair_amount": "generated",
+    "policy_deductible": "policy_deductable",
+    "policy_annual_premium": "policy_annual_premium",
+    "insured_age": "age",
+    "months_as_customer": "months_as_customer",
+    "vehicle_year": "auto_year",
+    "witnesses": "witnesses",
+    "number_of_vehicles": "number_of_vehicles_involved"
+  },
+  "forbidden_input_tokens": [
+    "fraud",
+    "audit",
+    "approve",
+    "escalat",
+    "chess",
+    "cross-fit",
+    "hobby",
+    "hobbies"
+  ],
+  "shortcut_warn": {
+    "single_field_majority_accuracy": 0.75,
+    "mild_vs_clear_escalation_rate_gap": 0.1,
+    "max_same_reason_share_in_reused_pairs": 0.9
+  },
+  "row_eligibility": {
+    "eligible_fast_track": {
+      "severity": [
+        "Trivial Damage",
+        "Minor Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "severity_overclaim": {
+      "severity": [
+        "Major Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "angle_mismatch": {
+      "severity": [
+        "Minor Damage",
+        "Major Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true,
+      "collision_known": true
+    },
+    "amount_inflated": {
+      "severity": [
+        "Trivial Damage",
+        "Minor Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "photo_unusable": {
+      "severity": [
+        "Trivial Damage",
+        "Minor Damage",
+        "Major Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "theft_unverifiable": {
+      "incident_type": [
+        "Vehicle Theft"
+      ]
+    },
+    "total_loss_valuation": {
+      "severity": [
+        "Total Loss"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "scope_review": {
+      "severity": [
+        "Trivial Damage",
+        "Minor Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    },
+    "liability_unclear": {
+      "severity": [
+        "Minor Damage",
+        "Major Damage"
+      ],
+      "require_multi_vehicle_police_unknown": true
+    },
+    "appraisal_required": {
+      "severity": [
+        "Major Damage"
+      ],
+      "exclude_theft": true,
+      "exclude_multi_vehicle_police_unknown": true
+    }
+  },
+  "amount_shortcut_guard": {
+    "min_noninflated_at_or_above_min_inflated": 50,
+    "inflated_max_must_not_exceed_noninflated_max": true
+  }
+}

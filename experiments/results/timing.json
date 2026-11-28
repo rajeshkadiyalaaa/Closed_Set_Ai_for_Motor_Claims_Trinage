@@ -1,0 +1,29 @@
+{
+  "prices_usd_per_million": {
+    "decision_in": 0.1,
+    "vlm_in": 0.75,
+    "vlm_out": 3.75
+  },
+  "decision": {
+    "n": 100,
+    "median_latency_s": 1.0332862290088085,
+    "p90_latency_s": 1.234198046138044,
+    "mean_input_tokens": 1445.92,
+    "mean_output_tokens": 0.0,
+    "mean_thinking_tokens": 0.0,
+    "share_with_thinking": 0.0,
+    "usd_per_1000": 0.144592
+  },
+  "vlm": {
+    "n": 100,
+    "median_latency_s": 5.131009771022946,
+    "p90_latency_s": 7.192371162422933,
+    "mean_input_tokens": 1296.92,
+    "mean_output_tokens": 168.91,
+    "mean_thinking_tokens": 196.25,
+    "share_with_thinking": 0.58,
+    "usd_per_1000": 2.34204
+  },
+  "latency_ratio": 4.965719688285137,
+  "cost_ratio": 16.197576629412413
+}
